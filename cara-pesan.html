@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cara Pesan - Warnya Toska</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Warnya Toska</h1>
+            </div>
+            <div class="menu-overlay"></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="cara-pesan.html">Cara Pesan</a></li>
+                <li><a href="about.html">Tentang</a></li>
+                <li><a href="#" id="login-btn">Login</a></li>
+                <li><a href="#" id="register-btn">Register</a></li>
+                <li><button class="close-menu">&times;</button></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h2>Cara Pesan</h2>
+            <p>Selamat datang di halaman cara pesan! Klik tombol di bawah untuk melihat panduan lengkap cara memesan.</p>
+            <button id="open-popup-btn" class="btn popup-trigger-btn">Lihat Cara Pesan & Langkah-Langkah</button>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Warnya Toska. Semua hak dilindungi.</p>
+    </footer>
+    <script src="effects.js"></script>
+    <script src="animasi.js"></script>
+    <script src="umak-kudeng-janda-pirang.js"></script>
+    <script src="menu.js"></script>
+    <script src="Reno thaingaku.js"></script>
+    <script src="auth.js"></script>
+    <script src="puqimay.js"></script>
+    <script src="kamparadoh.js"></script>
+    <script>
+        document.getElementById('open-popup-btn').addEventListener('click', function() {
+            window.openCaraPesanPopup();
+        });
+    </script>
+</body>
+</html>
